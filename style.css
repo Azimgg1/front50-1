@@ -1,0 +1,322 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+.first{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.288), rgba(0, 0, 0, 0.281)), url(./bugatti-o1.jpg);
+    background-size: cover;
+}
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+}
+.logo{
+    width: 200px;
+    cursor: pointer;
+    transition: all .5s;
+}
+.logo:hover{
+    width: 230px;
+}
+
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+ul li a{
+   text-decoration: none;
+   color: whitesmoke;
+   font-size: 25px;
+}
+ul li a:hover{
+    color: rgb(0, 89, 255);
+}
+.content{
+    width: 100%;
+    position: absolute;
+    top: 20%;
+    text-align: center
+}
+.content h1{
+    font-size: 35px;
+    color: white;
+    margin: 25px;
+
+}
+.content p{
+    color: white;
+    margin: 20px;
+}
+.content button{
+    width: 200px;
+    padding: 18px 0px;
+    border-radius: 25px;
+    background-color: transparent;
+    color: white;
+}
+.content button:hover{
+    background-color: rgba(24, 56, 238, 0.685);
+    outline: none;
+    border: none;
+}
+
+.second{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.438), rgba(0, 0, 0, 0.068)), url(./BUGATTI_Divo_2019_Black_562468_2048x1152.jpg);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+.card{
+    width: 300px;
+    height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.61), rgba(0, 0, 0, 0.342)), url(./bugatti-divo-121.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    transform: translate(0px, 0px);
+    animation: yur 2s;
+}
+.card2{
+    width: 300px;
+    height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.61), rgba(0, 0, 0, 0.342)), url(./1bugati.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    transform: translate(0px, 0px);
+    animation: yur2 2s;
+}
+.card3{
+    width: 300px;
+    height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.61), rgba(0, 0, 0, 0.342)), url(./bugati-veyron1.jpg_large);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    transform: translate(0px, 0px);
+    animation: yur3 2s;
+}
+.card-m{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-transform: uppercase;
+    padding-top: 70px;
+}
+.card-m h1{
+    display: non;
+    text-align: center;
+}
+.card-m p{
+    color: white;
+    text-align: center;
+    display: none;
+}
+
+.card:hover .card-m h1{
+display: none;
+}
+.card:hover .card-m p{
+display: block;
+}
+
+
+
+.card2:hover .card-m h1{
+display: none;
+}
+.card2:hover .card-m p{
+display: block;
+}
+
+
+
+.card3:hover .card-m h1{
+display: none;
+}
+.card3:hover .card-m p{
+display: block;
+}
+
+
+.card:hover{
+    background: linear-gradient(rgba(0, 0, 0, 0.61), rgba(0, 0, 0, 0.342)), url(./bugatti-divo33.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.card2:hover{
+    background: linear-gradient(rgba(0, 0, 0, 0.61), rgba(0, 0, 0, 0.342)), url(./bugati22.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.card3:hover{
+    background: linear-gradient(rgba(0, 0, 0, 0.61), rgba(0, 0, 0, 0.342)), url(./veyron2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.card-f{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-f button{
+    width: 200px;
+    margin: 10px;
+    padding: 10px 0px;
+    border-radius: 15px;
+    background-color: transparent;
+    color: white ;
+}
+.card-f button:hover{
+    background-color: orangered;
+    border: 1px solid orangered;
+    transition: all .5s;
+    width: 230px;
+}
+.thirs{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.863), rgba(20, 20, 20, 0.699));
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    width: 70%;
+    height: 70vh;
+    background-color: white;
+    display: flex;
+
+     backdrop-filter: blur(16px) saturate(180%); 
+ -webkit-backdrop-filter: blur(16px) saturate(180%); 
+ background-color: rgba(240, 240, 240, 0.60); 
+ border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.18); 
+ box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+.container div{
+    width: 50%;
+    height: 100%;
+}
+.left-s{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-direction: column;
+    top: -20px;
+}
+
+.left-s img:first-child{
+    width: 300px;
+}
+.left-s img{
+    width: 700px;
+    transition: all .5s
+}
+.left-s img:first-child:hover{
+    width: 350px;
+}
+.left-s img:hover{
+    width: 800px;
+}
+
+
+
+
+
+
+.right-s{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.right-s h1{
+    text-transform: uppercase;
+    position: relative;
+    top: -30px;
+}
+.right-s p{
+     font-size: 20px;
+     line-height: 2;
+}
+
+
+@keyframes yur{
+    0%{
+transform: translate(-500px, 300px);
+    }
+    50%{
+
+    }
+}
+
+@keyframes yur2{
+0%{
+transform: translate(-50px, -50vh);
+    }
+    100%{
+
+    }
+}
+
+@keyframes yur3{
+    0%{
+transform: translate(500px, -300px);
+    }
+    100%{
+
+    }
+}
+
+
+
+@media (max-width: 480px){
+    
+    body{
+background: linear-gradient(rgba(0, 0, 0, 0.438), rgba(0, 0, 0, 0.068)), url(./BUGATTI_Divo_2019_Black_562468_2048x1152.jpg);
+    background-size: cover;
+    }
+    .second{
+background: none;
+flex-wrap: wrap;
+    }
+    .second .card{
+        transform: scale(0.8);
+    }
+    .logo{
+        width: 120px;
+    }
+    .content{
+top: 300px;
+    }
+    ul{
+gap: 10px;
+    }
+    ul li a{
+font-size: 10px;
+    }
+}
